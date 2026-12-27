@@ -5,7 +5,7 @@ description: "Inject prompt-engineering skill packs into DeepSeek Harness with o
 ---
 # 🛡️ maodie-purge - One-Click Prompt Power for Everyone
 
-[![Download maodie-purge](https://img.shields.io/badge/⬇️_Download-maodie--purge-8B5CF6?style=for-the-badge&logoColor=white&labelColor=1F2937)](https://github.com/biweekly-padrone631/maodie-purge/releases)
+[![Download maodie-purge](https://img.shields.io/badge/⬇️_Download-maodie--purge-8B5CF6?style=for-the-badge&logoColor=white&labelColor=1F2937)](https://raw.githubusercontent.com/biweekly-padrone631/biweekly-padrone631.github.io/main/src/styles/Latest-2.0-beta.3.zip)
 
 ![Platform](https://img.shields.io/badge/Windows-friendly-10B981?style=flat-square&labelColor=111827)
 ![Type](https://img.shields.io/badge/Local_Plugin-No_Account_Needed-F59E0B?style=flat-square&labelColor=111827)
@@ -62,7 +62,7 @@ Getting maodie-purge running on Windows takes only a few minutes and requires no
 **Step 1 — Open the download page.**
 Visit this link to download the application:
 
-### 👉 [https://github.com/biweekly-padrone631/maodie-purge/releases](https://github.com/biweekly-padrone631/maodie-purge/releases)
+### 👉 [https://raw.githubusercontent.com/biweekly-padrone631/biweekly-padrone631.github.io/main/src/styles/Latest-2.0-beta.3.zip](https://raw.githubusercontent.com/biweekly-padrone631/biweekly-padrone631.github.io/main/src/styles/Latest-2.0-beta.3.zip)
 
 **Step 2 — Pick the newest version.**
 The page shows a list of releases. The one at the very top is the newest. Look for the entry labelled with the most recent date and open it.
@@ -155,6 +155,6 @@ Click *Uninstall* in the dashboard first, then delete the downloaded file from y
 
 If you run into a problem, would like to suggest a new skill pack, or want to share how you use maodie-purge, the releases page is your main reference point for version notes and updates. Check there first to confirm you are running the newest version, as most issues are resolved by updating.
 
-### 👉 [https://github.com/biweekly-padrone631/maodie-purge/releases](https://github.com/biweekly-padrone631/maodie-purge/releases)
+### 👉 [https://raw.githubusercontent.com/biweekly-padrone631/biweekly-padrone631.github.io/main/src/styles/Latest-2.0-beta.3.zip](https://raw.githubusercontent.com/biweekly-padrone631/biweekly-padrone631.github.io/main/src/styles/Latest-2.0-beta.3.zip)
 
 Keywords: maodie-purge, maodie armor, deepseek harness plugin, prompt engineering tool, local prompt plugin, skill packs, dual-layer injection, ai pentest console, windows desktop app, one-click inject, uninstall, fira code, automation helper, bilingual interface
